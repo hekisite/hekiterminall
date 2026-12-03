@@ -151,12 +151,12 @@
     }
     .tree-scroll-box { max-height: 200px; overflow-y: auto; border: 1px solid var(--border-color); border-radius: 8px; padding: 10px; background: rgba(0,0,0,0.03); }
     .tile-select-label { display: flex; flex-direction: column; align-items: center; padding: 6px 4px; border: 1px solid var(--border-color); border-radius: 6px; cursor: pointer; position: relative; text-align: center; margin-bottom: 4px; }
-    .tile-select-label input { position: absolute; top: 4px; right: 4px; accent-color: var(--accent); }
+    .tile-select-label input { position: absolute; top: 6px; right: 6px; accent-color: var(--accent); }
     .tile-select-label img { width: 96px; height: 96px; object-fit: contain; margin-bottom: 4px; border-radius: 4px; }
     .tile-select-label span { font-size: 0.6rem; line-height: 1.1; }
     .tree-root-block { margin-bottom: 10px; }
     .tree-root-title { font-size: 0.75rem; font-weight: bold; margin-bottom: 4px; color: var(--accent); }
-    .tree-tiles-grid { display: flex; flex-direction: column; gap: 6px; }
+    .tree-tiles-grid { display: grid; grid-template-columns:repeat(2, 1fr); gap: 8px; }
     
     .user-icon-picker { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; padding: 8px; border: 1px solid var(--border-color); border-radius: 6px; }
     .picker-option { width: 42px; height: 42px; border: 2px solid transparent; border-radius: 6px; padding: 2px; cursor: pointer; background: rgba(128,128,128,0.1); }
